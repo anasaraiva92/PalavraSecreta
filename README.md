@@ -194,7 +194,7 @@ Consulta a [documentação dos testes](docs/Testes.md) para conhecer a metodolog
 
 A implementação local foi compilada e submetida às campanhas de validação documentadas. A documentação principal encontra-se preparada.
 
-A licença MIT do projeto e a origem dos dicionários estão formalizadas. A publicação do código-fonte encontra-se em preparação. A distribuição da biblioteca NVDA permanece condicionada à verificação das obrigações aplicáveis.
+A licença MIT do projeto e a origem dos dicionários estão formalizadas. O código-fonte está publicado no GitHub em [anasaraiva92/PalavraSecreta](https://github.com/anasaraiva92/PalavraSecreta). A distribuição binária ainda não foi publicada. A distribuição da biblioteca NVDA permanece condicionada à verificação das obrigações aplicáveis.
 
 Limitações conhecidas:
 
