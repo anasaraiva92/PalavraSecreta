@@ -1,0 +1,76 @@
+# Build artifacts
+/build/
+/bin/
+/obj/
+/dist/
+*.exe
+*.dll
+*.so
+*.dylib
+*.o
+*.obj
+*.a
+*.lib
+*.pdb
+*.ilk
+# Runtime and personal data
+/runtime/
+/userdata/
+/logs/
+/saves/
+historico.txt
+pontuacoes.txt
+profiles.json
+settings.local.json
+*.sqlite
+*.sqlite3
+# Python tools and tests
+__pycache__/
+*.pyc
+.pytest_cache/
+.venv/
+venv/
+.coverage
+# IDE and editors
+.vs/
+.vscode/
+.idea/
+*.user
+*.suo
+# Temporary files
+*.tmp
+*.bak
+*.bak_*
+*.log
+*~
+Thumbs.db
+Desktop.ini
+.DS_Store
+# Local secrets
+.env
+.env.*
+!.env.example
+
+# Additional publication safeguards
+/Por-Analisar/
+/backups/
+/reports/
+/evidence/
+/artifacts/
+*.zip
+*.7z
+*.rar
+*.lock
+*.dmp
+*.stackdump
+*.pem
+*.key
+*.pfx
+*.p12
+id_rsa
+id_ed25519
+credentials.json
+secrets.json
+partida_pendente.txt
+transacao.txt
+palavra_secreta.lock
